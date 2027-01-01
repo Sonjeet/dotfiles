@@ -1,0 +1,44 @@
+-- TypeScript / JavaScript: NOT YET ENABLED.
+--
+-- This file is a scaffold. When TypeScript work starts, follow the checklist
+-- below; everything else in the config (LspAttach keymaps, conform, DAP UI,
+-- neogen) picks the language up automatically once these pieces are in place.
+--
+-- TODO checklist:
+--   [ ] lua/plugins/lsp.lua      mason-lspconfig ensure_installed: add "ts_ls"
+--                                (and optionally "eslint" for lint diagnostics)
+--   [ ] lua/plugins/treesitter.lua  parsers: add "typescript", "tsx", "javascript",
+--                                "css", "html"
+--   [ ] lua/plugins/formatting.lua  formatters_by_ft: typescript/typescriptreact/
+--                                javascript/javascriptreact/json/css = { "prettierd" }
+--   [ ] lua/plugins/lsp.lua      mason-tool-installer ensure_installed: add
+--                                "prettierd", "js-debug-adapter"
+--   [ ] lua/plugins/dap.lua      adapter "pwa-node" pointing at mason's
+--                                js-debug-adapter, configurations for
+--                                typescript/javascript (launch file / attach)
+--   [ ] lua/plugins/neogen.lua   languages.typescript.template.annotation_convention
+--                                = "jsdoc"
+--   [ ] uncomment the block below
+--
+-- vim.lsp.config("ts_ls", {
+--   -- ts_ls is the typescript-language-server wrapper around tsserver.
+--   -- Inlay hint settings mirror VSCode's "typescript.inlayHints.*".
+--   settings = {
+--     typescript = {
+--       inlayHints = {
+--         includeInlayParameterNameHints = "literals", -- "none" | "literals" | "all"
+--         includeInlayFunctionParameterTypeHints = true,
+--         includeInlayVariableTypeHints = false,
+--         includeInlayPropertyDeclarationTypeHints = true,
+--         includeInlayFunctionLikeReturnTypeHints = true,
+--         includeInlayEnumMemberValueHints = true,
+--       },
+--     },
+--     javascript = {
+--       inlayHints = {
+--         includeInlayParameterNameHints = "literals",
+--         includeInlayFunctionParameterTypeHints = true,
+--       },
+--     },
+--   },
+-- })
