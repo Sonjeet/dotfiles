@@ -1,0 +1,21 @@
+# Tracked in the dotfiles repo and symlinked to ~/.gitconfig.
+# Keep machine-specific settings, such as user.email, in ~/.gitconfig.local.
+# `git config --global` writes to this file, so set those by editing
+# ~/.gitconfig.local instead.
+[user]
+	name = Sonjeet Paul
+[color]
+	ui = auto
+[core]
+	pager = less -FMRiX
+[push]
+	default = simple
+[alias]
+	dag = log --graph --format='format:%C(yellow)%h%C(reset) %C(blue)\"%an\" <%ae>%C(reset) %C(magenta)%cr%C(reset)%C(auto)%d%C(reset)%n%s' --date-order
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[include]
+	path = ~/.gitconfig.local
